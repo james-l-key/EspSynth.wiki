@@ -21,7 +21,7 @@ This guide is intended for developers who want to compile, flash, and modify the
 * **Git:** For cloning the repository.
 * **ESP-IDF (Espressif IoT Development Framework):** This project relies heavily on ESP-IDF.
     * Follow Espressif's official **[ESP-IDF Programming Guide](https://docs.espressif.com/projects/esp-idf/en/latest/esp32s3/get-started/index.html)** for installation instructions specific to your OS (Windows, macOS, Linux).
-    * Ensure you install **version X.Y.Z** *(Update with the specific ESP-IDF version the project targets)* or later, including all prerequisites (CMake, Python, Ninja, etc.).
+    * Ensure you install **version 5.4.1**  or later, including all prerequisites (CMake, Python, Ninja, etc.).
     * Make sure the required toolchains for ESP32-S3 are installed.
 
 ## Setup Instructions
